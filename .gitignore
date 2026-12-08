@@ -1,0 +1,30 @@
+# Entornos virtuales y Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Variables de entorno y archivos locales
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Bases de datos locales y respaldos generados
+data/db/*.db
+data/db/*.sqlite*
+data/raw/*.parquet
+data/raw/*.csv
+data/backups/
+
+# Modelos entrenados pesados (si superan tamaños cómodos o se regeneran con main_train.py)
+models/*.joblib
+models/*.pkl
